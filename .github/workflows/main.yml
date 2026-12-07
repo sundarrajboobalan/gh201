@@ -2,7 +2,7 @@ name: Upstream & Downstream Pipeline
 on: workflow_dispatch
 jobs:
   first-job:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     steps:
       - name: Print greeting
         run: echo "Hello World!"
